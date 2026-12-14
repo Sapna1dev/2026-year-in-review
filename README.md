@@ -1,0 +1,2 @@
+# 2026 — A Year of Becoming
+Upload index.html and the assets folder to the root of a new public GitHub repository named 2026-year-in-review. In Settings > Pages, choose Deploy from a branch, main, / (root), then Save. Open the resulting URL on a phone and in a private browser. Test every gallery image and the navigation before submitting. Review all photos for permission to publish, especially class screenshots. Videos are not included. Dates for art and exploration are broad because exact months were not provided.
